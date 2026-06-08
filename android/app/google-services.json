@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137106747958",
+    "project_id": "pemograman-berbasis-mobile",
+    "storage_bucket": "pemograman-berbasis-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137106747958:android:04ceaa33e4d197066c1e97",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgju2UZe41bwFz44R8V-qbxdbsuVt9Dpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
