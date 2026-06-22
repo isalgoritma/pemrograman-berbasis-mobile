@@ -15,7 +15,11 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                BuildableName = "pbm_projek.app"
+=======
+               BuildableName = "flutter_application_1.app"
+>>>>>>> 2cd8dd759f78e06080bb63af2facf66d60951383
                BlueprintName = "Runner"
                ReferencedContainer = "container:Runner.xcodeproj">
             </BuildableReference>
@@ -31,7 +35,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "pbm_projek.app"
+=======
+            BuildableName = "flutter_application_1.app"
+>>>>>>> 2cd8dd759f78e06080bb63af2facf66d60951383
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -66,7 +74,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "pbm_projek.app"
+=======
+            BuildableName = "flutter_application_1.app"
+>>>>>>> 2cd8dd759f78e06080bb63af2facf66d60951383
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -83,7 +95,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "pbm_projek.app"
+=======
+            BuildableName = "flutter_application_1.app"
+>>>>>>> 2cd8dd759f78e06080bb63af2facf66d60951383
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>

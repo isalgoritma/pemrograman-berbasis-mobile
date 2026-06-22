@@ -5,9 +5,17 @@
 *.swp
 .DS_Store
 .atom/
+<<<<<<< HEAD
 .buildlog/
 .history
 .svn/
+=======
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+>>>>>>> 2cd8dd759f78e06080bb63af2facf66d60951383
 migrate_working_dir/
 
 # IntelliJ related
@@ -16,6 +24,7 @@ migrate_working_dir/
 *.iws
 .idea/
 
+<<<<<<< HEAD
 # VS Code
 .vscode/
 
@@ -62,3 +71,30 @@ coverage/
 # Sensitive - JANGAN UPLOAD INI!
 .env
 google-services.json
+=======
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+>>>>>>> 2cd8dd759f78e06080bb63af2facf66d60951383
